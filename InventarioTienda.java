@@ -46,7 +46,7 @@ public class InventarioTienda {
         }
 
         System.out.println("");
-        System.out.println("========== RESUMEN ==========");
+        System.out.println("Resumen");
         System.out.println("Cantidad de productos registrados: " + n);
         System.out.println("Valor total del inventario: " + valorTotal);
         System.out.println("El precio del producto mas caro es: " + precioMasCaro);
